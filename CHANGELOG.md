@@ -21,6 +21,12 @@ and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   - The MCP server is named `termute`, so a client sees its tools as
     `mcp__termute__*` and must grant them again.
 
+### Changed (a new application icon)
+
+- Termute has its own sign: beads growing into a block cursor, black on maize
+  yellow. It replaces the terminal-window icon on all three systems, with a
+  version redrawn for 16 and 32 px, and is the manual's favicon.
+
 ### Fixed (a dead pane says it is dead)
 
 - A pane whose shell exited with a failure kept its cursor and looked alive.
